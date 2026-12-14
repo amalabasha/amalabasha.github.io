@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amala Basha portfolio</title>
+<meta name="claude:search" content="A one-page personal portfolio for an AI product manager. It shows AI agents and copilots shipped for a service-desk platform, earlier 0 to 1 product work, career timeline and contact details. Dark navy page with warm yellow accents, screen recordings of AI agents and an auto-playing phone walkthrough of a travel app, like a product leader's personal site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b1433;--bg2:#111c44;--card:#16224f;--ink:#eef1fb;--mute:#a9b3d6;--line:#263468;--blue:#3b4fd8;--teal:#4fc1c6;--sun:#f7e463;--red:#e8452c}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(30px,4.2vw,46px);font-weight:800;margin-bottom:14px}
+h3{font-size:22px;font-weight:700}
+p{margin:0 0 12px;max-width:66ch}
+a{color:var(--sun)}
+img{max-width:100%;display:block}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{color:var(--mute);font-size:18px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:rgba(11,20,51,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:12px max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+nav b{font-family:"Red Hat Display";font-size:18px;margin-right:auto}
+nav .links{display:flex;gap:20px}
+nav a{color:var(--mute);text-decoration:none;font-weight:500;font-size:15px}
+nav a:hover{color:var(--ink)}
+nav a.me{font-family:"Red Hat Display";font-size:18px;font-weight:700;color:var(--ink);margin-right:auto}
+nav a.me:hover{color:var(--sun)}
+nav a.cta{color:var(--bg);background:var(--sun);padding:8px 14px;border-radius:999px;font-weight:600}
+@media(max-width:620px){nav .links{display:none}}
+</style>
+<nav><div class="wrap"><a class="me" href="https://www.linkedin.com/in/amala-basha-alungal-b0811a3b/" target="_blank" rel="noopener">Amala Basha</a><span class="links"><a href="#work">Today</a><a href="#how">My approach</a><a href="#before">Before AI</a></span><a class="cta" href="#contact">Contact</a></div></nav>
+
+<style>
+.hero .wrap{display:block}
+.hero .wrap>div{max-width:820px}
+.hero h1{font-size:clamp(38px,5.6vw,62px);font-weight:800;margin:10px 0 18px}
+.kicker{color:var(--teal);font-weight:600}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 26px;padding:0;list-style:none}
+.facts li{border:1px solid var(--line);background:var(--bg2);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--mute)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none}
+.btn.p{background:var(--sun);color:var(--bg)}
+.btn.s{border:1px solid var(--line);color:var(--ink)}
+.vid{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 30px 60px -25px #000}
+.vid .bar{display:flex;align-items:center;gap:6px;padding:9px 12px;background:#eef0f6}
+.vid .bar i{width:10px;height:10px;border-radius:50%;background:#cfd4e4}
+.vid .bar span{margin-left:8px;font-size:13px;color:#56607a}
+.vid video,.vid img{display:block;width:100%;height:auto;background:#fff}
+.vid figcaption,.cap{font-size:13px;color:var(--mute);padding:10px 12px;background:var(--card)}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band hero"><div class="wrap">
+  <div>
+    <span class="kicker">AI Product Manager · Dubai</span>
+    <h1>Product leader building AI products from 0→1 to scale.</h1>
+    <p class="lede">I've built and scaled products across B2B SaaS, super app ecosystems, traveltech and fintech. Today I lead the AI transformation at DeskDay, a B2B SaaS platform for managed service providers, shipping agents and copilots while keeping the platform customers rely on running.</p>
+    <ul class="facts"><li>Agentic AI · Gen AI</li><li>PMP® · CSPO®</li><li>Agile practitioner · Scrum, XP, Lean</li></ul>
+    <div class="btns"><a class="btn p" href="#work">See my work</a><a class="btn s" href="#contact">Contact me</a></div>
+  </div>
+
+</div></header>
+
+<style>
+#work{background:var(--bg2)}
+.ints{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:18px 0 8px}
+.ints span{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:4px 11px;color:var(--ink)}
+.ints .lbl{border:0;padding-left:0;color:var(--mute)}
+.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(24px,4vw,56px);align-items:center;padding-block:clamp(28px,4vw,48px);border-top:1px solid var(--line)}
+.case:nth-of-type(even) .shot{order:-1}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;margin-bottom:12px}
+.t-beta{background:var(--teal);color:var(--bg)}
+.t-live{background:var(--sun);color:var(--bg)}
+.t-build{background:var(--red);color:#fff}
+.t-own{background:var(--blue);color:#fff}
+.vid.narrow{max-width:440px;justify-self:center;width:100%}
+.vid.tall video{max-height:560px;object-fit:contain}
+.loop{display:grid;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(18px,3vw,28px)}
+.loop .st{background:var(--bg);border-radius:10px;padding:14px 16px}
+.loop .st b{display:block;font-family:"Red Hat Display";font-size:20px}
+.loop .st span{color:var(--mute);font-size:15px}
+.loop .st.hot b{color:var(--sun)}
+.loop .ar{text-align:center;color:var(--teal);font-size:18px;line-height:1}
+.loop .back{margin-top:6px;text-align:center;font-size:14px;color:var(--teal);border-top:1px dashed var(--line);padding-top:10px}
+.case .wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);grid-template-areas:"h v" "t v";column-gap:clamp(24px,4vw,56px);row-gap:12px;align-items:start;margin-top:8px}
+.case .wide h4{grid-area:h;align-self:end}
+.case .wide p{grid-area:t}
+.case .wide figure{grid-area:v}
+@media(max-width:860px){.case .wide{grid-template-columns:minmax(0,1fr);grid-template-areas:"h" "t" "v"}}
+.case .wide h4{font-family:"Red Hat Display";font-size:20px;margin:0}
+.case .wide p{color:var(--mute);margin:0}
+.batabs{display:inline-flex;gap:4px;margin-left:8px;background:#dde1ee;border-radius:999px;padding:3px}
+.batabs button{border:0;background:transparent;border-radius:999px;padding:6px 14px;min-height:32px;font:600 13px "Red Hat Text",sans-serif;color:#56607a;cursor:pointer}
+.batabs button[aria-selected=true]{background:#fff;color:#121826;box-shadow:0 1px 3px rgba(0,0,0,.15)}
+.batabs button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.ba .stage{aspect-ratio:1470/756;background:#fff;overflow:hidden;position:relative}
+.ba .stage [hidden]{display:none!important}
+.ba .stage img,.ba .stage video{width:100%;height:100%;object-fit:contain}
+.agw{background:#fff}
+.agw .scr{height:clamp(420px,62vh,620px);overflow-y:auto;background:#fff;overscroll-behavior:contain}
+.agw .scr img{display:block;width:100%;height:auto}
+.agw .scr [hidden]{display:none!important}
+.cl{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(18px,2.5vw,26px)}
+.clh b{display:block;font-family:"Red Hat Display";font-size:18px}
+.clh span{font-size:13px;color:var(--mute)}
+.clg{list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;counter-reset:none}
+.clg li{position:relative;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:4px}
+.clg li:not(:last-child)::after{content:"→";position:absolute;right:-10px;top:22px;color:var(--teal);font-size:14px;background:var(--card);line-height:1;padding:1px 0}
+.clg li:first-child{border-color:var(--teal)}
+.clg i{font-style:normal;font-family:"Red Hat Display";font-weight:800;font-size:13px;color:var(--teal)}
+.clg b{font-family:"Red Hat Display";font-size:17px}
+.clg em{font-style:normal;font-size:13px;color:var(--ink)}
+.clg small{font-size:12px;color:var(--mute);line-height:1.35;margin-top:4px}
+.clg s{text-decoration:none;font-size:13px;font-weight:600;color:var(--sun);margin-top:auto;padding-top:8px;border-top:1px solid var(--line)}
+.clr{position:relative;height:20px;margin:0 12.5%;border:1.5px solid var(--teal);border-top:0;border-radius:0 0 10px 10px;opacity:.8}
+.clr::before{content:"";position:absolute;left:-6px;top:-2px;border:5px solid transparent;border-bottom:7px solid var(--teal);border-top:0}
+.clt{margin:8px 0 0;text-align:center;font-size:13px;color:var(--mute)}
+@media(max-width:600px){.clr{margin:0 25%}.clg{grid-template-columns:repeat(2,minmax(0,1fr))}.clg li:nth-child(2)::after{display:none}}
+.case h3{font-size:clamp(24px,2.6vw,30px);margin-bottom:12px}
+.case ul{padding-left:18px;margin:10px 0 0;color:var(--mute)}
+.case li{margin-bottom:6px}
+.case li b{color:var(--ink);font-weight:600}
+.shot{margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 30px 60px -35px #000}
+.shot .bar{display:flex;gap:6px;padding:10px 12px;border-bottom:1px solid var(--line)}
+.shot .bar i{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.ph{aspect-ratio:16/10;display:grid;place-items:center;text-align:center;padding:20px;color:var(--mute);font-size:14px;background:repeating-linear-gradient(135deg,transparent 0 14px,rgba(255,255,255,.025) 14px 28px)}
+.ph b{display:block;color:var(--ink);font-size:16px;margin-bottom:4px}
+@media(max-width:860px){.case{grid-template-columns:minmax(0,1fr)}.case:nth-of-type(even) .shot{order:0}}
+</style>
+<section id="work" class="band"><div class="wrap">
+  <h2>Building a digital workforce at DeskDay</h2>
+  <p class="lede">AI agents that work side by side with MSP technicians in one shared workspace. Agents take on triage, dispatch and routine work on their own, and bring a human in wherever judgement matters. I own the strategy, the phased rollout on a live platform with forward compatibility planned in, and the economics that keep it sustainable.</p>
+  <div class="ints"><span class="lbl">DeskDay integrations</span><span>Stripe</span><span>Slack</span><span>Microsoft Teams</span><span>QuickBooks</span><span>Xero</span><span>Zoho</span></div>
+
+  <article class="case">
+    <div>
+      <span class="tag t-beta">0→1 · In beta</span>
+      <h3>Triage &amp; Dispatch Agent</h3>
+      <p>An agent built for MSPs and IT teams that does the first ten minutes of every ticket. I ran it end to end: discovery, strategy, agent design and delivery.</p>
+      <ul>
+        <li><b>Intake</b>: asks the customer follow-up questions wherever needed and collects missing information, the way a technician would.</li>
+        <li><b>Triage</b>: sets category and priority.</li>
+        <li><b>Dispatch</b>: assigns the ticket by skills and availability.</li>
+        <li><b>Explains itself.</b> Every dispatched ticket carries human-readable reasoning for each phase.</li>
+      </ul>
+    </div>
+    <figure class="vid" style="margin:0"><div class="bar"><i></i><i></i><i></i><span>Triage &amp; Dispatch Agent · full flow</span></div><video src="media/agentflow.mp4" poster="media/agentflow.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Recording of the agent taking a new ticket through intake, triage and dispatch, suggesting a technician for confirmation, and logging the activity"></video><figcaption>Real screens with test data, shown at 2× speed.</figcaption></figure>
+    <div class="wide">
+      <h4>What the customer sees</h4>
+      <p>Before a technician touches the ticket, the agent asks the customer what's missing in the portal: what happens, since when, who else is affected and what they've tried. By the time it's dispatched, the ticket already has all the facts it needs to triage.</p>
+      <figure class="vid" style="margin:0"><div class="bar"><i></i><i></i><i></i><span>Customer portal · clarification loop</span></div><video src="media/clarify.mp4" poster="media/clarify.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Recording of the agent asking a customer follow-up questions about a VPN issue in the customer portal"></video><figcaption>Real screens with test data, shown at 2× speed.</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="case">
+    <div>
+      <span class="tag t-live">Shipped</span>
+      <h3>Helena, a copilot for technicians</h3>
+      <p>Helena sits beside the technician, not in place of them. It cuts the hunting and drafting so the human judgement goes where it counts.</p>
+      <ul>
+        <li><b>Guided solutions</b> from past tickets, knowledge bases and vendor docs, each step cited, with similar tickets one click away.</li>
+        <li><b>Honest about certainty.</b> A low confidence score tells the tech to gather facts first, not follow blindly.</li>
+        <li><b>Summaries on demand</b> so anyone picking up the ticket is up to speed in seconds.</li>
+        <li><b>Acts with human approval.</b> It drafts the customer reply, posts it and closes the ticket, and each step waits for the technician to approve.</li>
+        <li><b>Sentiment signals</b> so techs see an unhappy customer early.</li>
+      </ul>
+    </div>
+    <figure class="vid" style="margin:0"><div class="bar"><i></i><i></i><i></i><span>Helena copilot on a ticket</span></div><video src="media/copilot.mp4" poster="media/copilot.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Recording of Helena troubleshooting a VPN ticket with cited steps and similar tickets, summarising it, messaging the customer and closing the ticket with approval, and analysing sentiment"></video><figcaption>Real screens with test data, shown at 3× speed.</figcaption></figure>
+  </article>
+
+  <article class="case">
+    <div>
+      <span class="tag t-live">Shipped</span>
+      <h3>From dashboard to conversation</h3>
+      <p>I led the rebuild of the legacy homescreen into a conversational interface, owning strategy, UX direction and delivery. Technicians ask for what they need and act on it in one place.</p>
+      <ul>
+        <li><b>Run tickets by talking</b>: create, add notes, close and message the customer.</li>
+        <li><b>Human in the loop.</b> Helena shows exactly what it's about to do and acts only after you approve.</li>
+                <li><b>Forward compatible</b>: the new surface ships in phases while the legacy flows keep working.</li>
+      </ul>
+    </div>
+    <figure class="vid ba" style="margin:0">
+      <div class="bar"><i></i><i></i><i></i><span class="batabs" role="tablist" aria-label="Homescreen before and after"><button type="button" role="tab" id="baB" aria-selected="false">Before</button><button type="button" role="tab" id="baA" aria-selected="true">After</button></span></div>
+      <div class="stage">
+        <img id="baImg" src="media/legacy.jpg" alt="Legacy DeskDay homescreen: ticket counts, charts by priority and board, and a calendar" loading="lazy" hidden>
+        <video id="baVid" src="media/askhelena.mp4" poster="media/askhelena.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Recording of Ask Helena creating, updating and closing a ticket through conversation, each action after approval"></video>
+      </div>
+      <figcaption><span id="baCap">After: Ask Helena, the conversational homescreen.</span> Real screens with test data.</figcaption>
+    </figure>
+  </article>
+
+  <article class="case">
+    <div>
+      <span class="tag t-own">Owned end to end</span>
+      <h3>Making the AI pay for itself</h3>
+      <p>My playbook for AI unit economics, from the first token to the price on the invoice. It works for any AI feature and runs as a monthly loop, because new features, models and prices can change frequently.</p>
+      <ul>
+        <li><b>Measure.</b> Route every call through one gateway, tag it by feature, model and customer, and reconcile against provider bills.</li>
+        <li><b>Reduce.</b> Cap non-production usage and stop failing loops and blind retries before tuning anything.</li>
+        <li><b>Optimise.</b> Use the smallest model that passes the evals, cache what doesn't change and send models only what they need.</li>
+        <li><b>Price.</b> Charge for the work AI completes, set fair-use limits on anything unlimited, and track margin per customer and plan.</li>
+      </ul>
+    </div>
+    <figure class="cl" style="margin:0" aria-label="Diagram of the AI cost loop: measure, reduce, optimise, price, repeated monthly">
+      <div class="clh"><b>Measure first, then reduce, optimise and price</b><span>Each step needs the numbers from the one before</span></div>
+      <ol class="clg">
+        <li><i>1</i><b>Measure</b><em>Where does each $ go?</em><small>Watch: tracked vs billed spend</small><s>Full visibility of spend</s></li>
+        <li><i>2</i><b>Reduce</b><em>What can we stop?</em><small>Watch: tokens per useful result</small><s>Waste cut before tuning</s></li>
+        <li><i>3</i><b>Optimise</b><em>Same result, fewer $?</em><small>Watch: cost per task</small><s>Lower cost per answer</s></li>
+        <li><i>4</i><b>Price</b><em>Who pays, and how?</em><small>Watch: margin per customer and plan</small><s>Margin on every action</s></li>
+      </ol>
+      <div class="clr" aria-hidden="true"></div><p class="clt">Back to Measure every month, as features, models and prices change</p>
+    </figure>
+  </article>
+</div></section>
+
+<style>
+.dash{background:#fff;color:#121826;border-radius:14px;padding:16px;box-shadow:0 30px 60px -30px #000}
+.dash .dh{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px}
+.dash .dh b{font-family:"Red Hat Display";font-size:18px}
+.dash .dh span{font-size:13px;color:#6b7280}
+.brief{background:#f3f1ff;border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.brief b{font-size:14px;color:#4b3fd1}
+.brief p{margin:4px 0 0;font-size:14px;color:#374151}
+.bl{filter:blur(5px);user-select:none;font-style:normal}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.tiles>div{border:1px solid #e5e7eb;border-radius:10px;padding:10px;display:grid;gap:2px}
+.tiles em{font-style:normal;font-size:12px;font-weight:600;color:#4b3fd1}
+.tiles small{font-size:13px;line-height:1.3;color:#6b7280;min-height:2.6em}
+.tiles strong{font-family:"Red Hat Display";font-size:24px;line-height:1.2}
+.spark{display:flex;align-items:flex-end;gap:3px;height:22px}
+.spark i{flex:1;background:#c7c2fb;border-radius:2px}
+.meter{display:block;height:6px;background:#eef0f4;border-radius:3px;overflow:hidden;margin-top:6px}
+.meter i{display:block;height:100%;background:#4b3fd1}
+.tags{display:flex;gap:4px;flex-wrap:wrap;margin-top:4px}
+.tags i{font-size:12px;background:#f3f4f6;border-radius:6px;padding:2px 6px}
+.split{display:flex;height:6px;border-radius:3px;overflow:hidden;margin-top:6px}
+.split .pos,.key .pos{background:#16a34a}.split .neg,.key .neg{background:#dc2626}
+.key{display:flex;align-items:center;gap:4px;font-size:12px;color:#6b7280;margin-top:4px}
+.key b{display:inline-block;width:8px;height:8px;border-radius:2px;margin-left:4px}
+.key b:first-child{margin-left:0}
+.dsec{font-size:13px;font-weight:600;color:#4b3fd1;margin:14px 0 8px}
+.chg{display:block;font-size:12px;color:#16a34a;margin-top:2px}
+.funs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.fn{border:1px solid #e5e7eb;border-radius:10px;padding:10px}
+.fn>b{display:block;font-size:13px;margin-bottom:6px}
+.fr{display:grid;grid-template-columns:52px minmax(0,1fr) 22px;gap:6px;align-items:center;font-size:12px;color:#6b7280;margin:4px 0}
+.fb{height:8px;background:#eef0f4;border-radius:4px;overflow:hidden}.fb i{display:block;height:100%;background:#4b3fd1;filter:blur(3px)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.bars div{display:grid;grid-template-columns:96px minmax(0,1fr);gap:8px;align-items:center;font-size:12px;color:#374151;margin:6px 0}
+.bars i{display:block;height:10px;border-radius:3px;background:#f59e0b;filter:blur(3px)}
+.accts div{display:flex;justify-content:space-between;gap:8px;font-size:13px;padding:6px 0;border-bottom:1px solid #f0f1f4}
+.accts em{font-style:normal;font-size:12px;color:#b45309;background:#fef3c7;border-radius:6px;padding:1px 6px;white-space:nowrap}
+.acts .ac{display:grid;grid-template-columns:auto 110px minmax(0,1fr);gap:8px;align-items:center;font-size:13px;padding:6px 0;border-bottom:1px solid #f0f1f4}
+.pri{font-size:11px;font-weight:700;border-radius:6px;padding:2px 6px;color:#fff}.p1{background:#dc2626}.p2{background:#f59e0b}.p3{background:#6b7280}
+.ag{color:#4b3fd1;font-weight:600}
+@media(max-width:600px){.funs,.two{grid-template-columns:minmax(0,1fr)}.acts .ac{grid-template-columns:auto minmax(0,1fr)}.acts .ac .bl{grid-column:1/-1}}
+.dash figcaption{font-size:13px;color:#6b7280;margin-top:10px}
+@media(max-width:600px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.how .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(28px,5vw,64px);align-items:center}
+.hub{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.hub div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center;font-size:14px;font-weight:600}
+.hub .core{grid-column:1/-1;background:var(--sun);color:var(--bg);border:0;font-family:"Red Hat Display";font-size:18px;padding:18px}
+.hub small{display:block;font-weight:400;color:var(--mute);font-size:13px}
+.hub .core small{color:#3a3a20}
+@media(max-width:860px){.how .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.hub{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="how" class="band how"><div class="wrap">
+  <div>
+    <h2>I build with AI, not just for it</h2>
+    <p class="lede">My own PM work runs on agents. A team of them, each playing a role (Senior PM, Product Manager, Product Owner, Analytics, Research), reads Mixpanel, Jira, Intercom and API usage. Every morning they brief me on what needs me, ordered by urgency. Every month they write the full dashboard: what moved, where adoption stalls, where bugs pile up, and what each team should do next.</p>
+    <p>My development team is human engineers and AI agents working side by side. PRDs start as clickable prototypes built with Claude, both pick up the work from there, and I work with both: clarifying requirements, approving design changes and making the final call on edge cases. I write the system prompts behind our product workflows myself.</p>
+  </div>
+  <div>
+    <figure class="vid agw" style="margin:0">
+      <div class="bar"><i></i><i></i><i></i><span class="batabs" role="tablist" aria-label="Agent outputs"><button type="button" role="tab" id="agB" aria-selected="true">Morning brief</button><button type="button" role="tab" id="agD" aria-selected="false">Monthly dashboard</button></span></div>
+      <div class="scr" tabindex="0" aria-label="Scrollable view">
+        <img id="agBi" src="media/morning-brief.webp" alt="Daily morning brief: items needing attention ordered by urgency, each tagged by the agent that found it, then metrics by agent and the week's P1 actions. Details masked." loading="lazy">
+        <img id="agDi" src="media/pm-dashboard.webp" alt="Monthly PM dashboard: key metrics, AI adoption funnels, quality, API and AI cost, accounts to watch, competitive context and recommended actions by agent. Details masked." loading="lazy" hidden>
+      </div>
+      <figcaption>My real agent outputs, with every figure, account and action masked.</figcaption>
+    </figure>
+  </div>
+</div></section>
+
+<style>
+.prev{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
+.p{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(20px,3vw,30px)}
+.p .who{color:var(--mute);font-size:14px;margin-bottom:6px}
+.p h3{margin-bottom:10px}
+.nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+.nums div{border-top:2px solid var(--line);padding-top:8px;font-size:14px;color:var(--mute)}
+.nums b{display:block;font-family:"Red Hat Display";font-size:34px;line-height:1.1;color:var(--sun)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chips span{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:4px 10px;color:var(--mute)}
+@media(max-width:760px){.prev{grid-template-columns:minmax(0,1fr)}}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+.alif{--ab:#00a3ff;--abs:#e3f4ff;--ag:#f2f4f7;--ai:#121826;--am:#6b7a90;background:var(--ag);color:var(--ai);font-family:Roboto,system-ui,sans-serif}
+.alif .wrap{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(28px,6vw,80px);align-items:center}
+.alif h2{font-family:Roboto,sans-serif;font-weight:700;color:var(--ai)}
+.alif .who{color:var(--am);font-size:15px;margin-bottom:8px}
+.alif p{color:#3b475a}
+.phone{position:relative;background:#0e1117;border-radius:44px;padding:12px;box-shadow:0 40px 70px -30px rgba(0,60,120,.45);max-width:340px;margin:0 auto;width:100%}
+.prog{position:absolute;z-index:2;top:5px;left:40px;right:40px;display:flex;gap:4px}
+.prog i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.22);overflow:hidden}
+.prog i b{display:block;height:100%;width:0;background:var(--ab)}
+.prog i.done b{width:100%}
+.prog i.on b{animation:fill var(--dur,3.6s) linear forwards}
+.paused .prog i.on b{animation-play-state:paused}
+@keyframes fill{to{width:100%}}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:34px;background:#fff;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.track img{flex:0 0 100%;width:100%;aspect-ratio:540/1072;scroll-snap-align:start;object-fit:cover}
+.ctl{display:flex;justify-content:center;gap:10px;margin-top:16px}
+.ctl button{min-width:44px;height:44px;border-radius:999px;border:0;background:#fff;color:var(--ai);font:500 15px Roboto,sans-serif;padding:0 16px;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+.ctl button:focus-visible,.flow button:focus-visible{outline:3px solid var(--ab);outline-offset:2px}
+.flow{list-style:none;padding:0;margin:22px 0;display:grid;gap:6px}
+.flow button{width:100%;text-align:left;border:0;background:transparent;border-radius:12px;padding:10px 14px;font:16px/1.4 Roboto,sans-serif;color:var(--am);cursor:pointer;min-height:44px}
+.flow button b{color:var(--ai);font-weight:500;margin-right:6px}
+.flow button.on{background:#fff;color:#3b475a;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.flow button.on b{color:var(--ab)}
+.alif .did{padding-left:18px;margin:16px 0 18px;color:#3b475a}
+.alif .did li{margin-bottom:6px}
+.alif .note{font-size:11.5px;line-height:1.4;color:var(--am);margin-top:12px}
+.scap{text-align:center;font-size:15px;color:#3b475a;min-height:3em;margin:12px auto 0;max-width:340px}
+.scap b{color:var(--ai);font-weight:500}
+.atabs{display:flex;justify-content:center;margin-bottom:14px}
+.alif .chips{display:flex;flex-wrap:wrap;gap:8px}
+.alif .chips span{font-size:13px;background:var(--abs);color:#0a6fb0;border-radius:999px;padding:5px 11px;font-weight:500}
+@media(max-width:820px){.alif .wrap{grid-template-columns:minmax(0,1fr)}.phone{max-width:300px}}
+</style>
+<section id="before" class="band alif"><div class="wrap">
+  <div>
+    <div class="atabs"><span class="batabs" role="tablist" aria-label="AlifX journeys"><button type="button" role="tab" id="tShop" aria-selected="true">Shop</button><button type="button" role="tab" id="tTravel" aria-selected="false">Travel</button></span></div>
+    <div class="phone" id="ph">
+      <div class="prog" id="prog"></div>
+      <div class="track" id="trk" aria-label="AlifX app screens" tabindex="0">
+        <img src="img/home-entry.webp" alt="AlifX home with Flights, Shop, and Send now, pay later marked coming soon">
+        <img src="img/shop-home.webp" alt="AlifX shop home with phones and electronics, each showing the pay-now amount with Flexi">
+        <img src="img/shop-product.webp" alt="Product page for a phone with Flexi payment split into four">
+        <img src="img/shop-checkout.webp" alt="Shop checkout choosing Flexi payment over pay in full">
+        <img src="img/shop-done.webp" alt="Order placed screen with the Flexi payment plan">
+      </div>
+    </div>
+    <div class="ctl"><button id="prv" aria-label="Previous screen">‹</button><button id="pp">Pause</button><button id="nxt" aria-label="Next screen">›</button></div>
+  </div>
+  <div>
+    <div class="who">Alif Technology, Dubai · 2023–2025</div>
+    <h2>AlifX: a super app from zero to launch</h2>
+    <p>I owned strategy and roadmap for AlifX, a super app spanning e-commerce, travel and more, shipped on web, iOS and Android. Flexi payment, buy now and pay over time, ran through every journey.</p>
+    <ul class="did">
+      <li>Led Engineering, QA, Design and Marketing from discovery through release and adoption.</li>
+      <li>Wrote the PRDs and built Gen AI prototypes to settle design calls before handoff.</li>
+      <li>Kept senior leadership and multiple vendors aligned on scope and trade-offs.</li>
+      <li>Turned surveys, feedback loops and discovery sessions into product decisions.</li>
+      <li>Integrated external payment, buy now pay later and last-mile delivery partners across the UAE.</li>
+    </ul>
+    <div class="chips"><span>Checkout.com</span><span>Tabby</span><span>Tamara</span><span>iMile</span><span>Jeebly</span><span>Tawseel</span></div>
+  </div>
+</div></section>
+
+<style>
+.mgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:20px}
+.mc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(20px,3vw,30px);display:flex;flex-direction:column;gap:12px}
+.mc .who{color:var(--mute);font-size:14px}
+.mc h3{font-size:24px}
+.mc p{color:var(--mute);margin:0}
+.apps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.apps div{background:var(--bg);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:2px}
+.apps b{font-family:"Red Hat Display";font-size:20px}
+.apps span{font-size:13px;color:var(--mute)}
+.apps em{font-style:normal;font-family:"Red Hat Display";font-weight:800;font-size:24px;color:var(--sun);margin-top:6px}
+.mc .src{font-size:12px}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:4px}
+.nums div{border-top:2px solid var(--line);padding-top:8px;font-size:13px;color:var(--mute)}
+.nums b{display:block;font-family:"Red Hat Display";font-size:26px;line-height:1.1;color:var(--sun)}
+.hl{display:grid;gap:10px}
+.hl div{background:var(--bg);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:2px}
+.hl em{font-style:normal;font-family:"Red Hat Display";font-weight:800;font-size:20px;color:var(--sun)}
+.hl span{font-size:14px;color:var(--mute)}
+.tags2{display:flex;flex-wrap:wrap;gap:8px}
+.tags2 span{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:5px 12px;color:var(--ink)}
+.mc .why{color:var(--ink);margin-top:auto}
+@media(max-width:860px){.mgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band mob" style="background:var(--bg2)"><div class="wrap">
+  <h2>Where it started</h2>
+  <div class="mgrid">
+    <article class="mc">
+      <div class="who">Mobme Wireless · Product Owner · 2015–2018</div>
+      <h3>B2C customer apps for major banks and NBFCs</h3>
+      <p>Owned the roadmap and delivery of mobile lending and payments for leading Indian financial institutions, with UPI, wallets and third-party payments.</p>
+      <div class="apps">
+        <div><b>iMuthoot</b><span>Muthoot Finance · gold loans and payments</span><em>10M+ downloads</em></div>
+        <div><b>FedMobile</b><span>Federal Bank · mobile banking</span><em>10M+ downloads</em></div>
+      </div>
+      <p class="src">Live on Google Play and the App Store. Download counts are Google Play's current figures.</p>
+      <div class="nums">
+        <div><b>+18%</b>digital adoption</div>
+        <div><b>−20%</b>payment support tickets</div>
+        <div><b>+15%</b>release velocity</div>
+        <div><b>95%</b>sprint goals met</div>
+      </div>
+    </article>
+    <article class="mc">
+      <div class="who">Thoughtworks · Application Developer · 2012–2015</div>
+      <h3>Agile-first developer</h3>
+      <p>Built OpenStack cloud infrastructure features for Rackspace's hosting platform, working directly with product managers and designers. Learned to ship in small, tested increments in fully Agile teams.</p>
+      <div class="hl">
+        <div><em>OpenStack at Rackspace</em><span>Cloud infrastructure features for Rackspace's managed hosting platform</span></div>
+        <div><em>Agile practitioner</em><span>Scrum, XP and Lean from day one, still how I run teams</span></div>
+        <div><em>Quality built in</em><span>TDD, CI/CD and pair programming on every release</span></div>
+      </div>
+    </article>
+  </div>
+</div></section>
+
+<style>
+.tl{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:0}
+.tl li{display:grid;grid-template-columns:130px minmax(0,1fr);gap:18px;padding:14px 0;border-top:1px solid var(--line)}
+.tl time{color:var(--mute);font-size:14px;padding-top:3px}
+.tl b{font-family:"Red Hat Display";font-size:18px}
+.tl span{color:var(--mute)}
+.tl li:first-child b{color:var(--sun)}
+@media(max-width:520px){.tl li{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section class="band"><div class="wrap">
+  <h2>Career</h2>
+  <ol class="tl">
+    <li><time>2025 – now</time><div><b>Product Manager, DeskDay</b><br><span>AI transformation of a PSA platform for MSPs and IT Teams</span></div></li>
+    <li><time>2023 – 2025</time><div><b>Product Manager, Alif Technology</b><br><span>AlifX super app, 0→1 on web, iOS and Android</span></div></li>
+    <li><time>2022 – 2023</time><div><b>Project Manager, HSJB Business Consulting</b><br><span>Client delivery in HR Transformation and performance improvement in SMBs, with Gen AI in proposals and research</span></div></li>
+    <li><time>2015 – 2018</time><div><b>Product Owner, Mobme Wireless</b><br><span>Fintech lending and payments</span></div></li>
+    <li><time>2012 – 2015</time><div><b>Application Developer, Thoughtworks</b><br><span>OpenStack at Rackspace; TDD, CI/CD, pair programming</span></div></li>
+  </ol>
+</div></section>
+
+<style>
+#contact{background:var(--sun);color:var(--bg)}
+#contact h2{font-size:clamp(34px,5vw,56px)}
+#contact p{color:#2b2f45}
+.links2{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.links2 a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;background:var(--bg);color:var(--ink);text-decoration:none;font-weight:600}
+footer{padding:18px max(5vw,16px);color:var(--mute);font-size:14px}
+</style>
+<section id="contact" class="band"><div class="wrap">
+  <h2>Let's talk.</h2>
+  <p>I'm open to AI product leadership roles. Happy to walk you through any of this work live.</p>
+  <div class="links2">
+    <a href="mailto:alungalbashaamala@gmail.com">alungalbashaamala@gmail.com</a>
+    <a href="https://wa.me/971521795623" target="_blank" rel="noopener">+971 52 179 5623</a>
+    <a href="https://www.linkedin.com/in/amala-basha-alungal-b0811a3b/">LinkedIn</a>
+  </div>
+</div></section>
+<footer><div class="wrap">Amala Basha · B.Tech Computer Science · PMP® · CSPO®</div></footer>
+
+<script>
+{
+const sets={
+ shop:[['img/home-entry.webp','AlifX home with Flights, Shop, and Send now, pay later marked coming soon','Home','One home for flights and shopping, with send now, pay later coming soon.'],
+  ['img/shop-home.webp','AlifX shop home with phones and electronics, each showing the pay-now amount with Flexi','Shop','Phones and electronics, each showing what you pay today.'],
+  ['img/shop-product.webp','Product page for a phone with Flexi payment split into four','Product','Flexi splits the price into four, right on the page.'],
+  ['img/shop-checkout.webp','Shop checkout choosing Flexi payment over pay in full','Checkout','Pay in full or Flexi, on a saved card.'],
+  ['img/shop-done.webp','Order placed screen with the Flexi payment plan','Order placed','The Flexi plan, payment by payment.']],
+ travel:[['img/home-entry.webp','AlifX home with Flights, Shop, and Send now, pay later marked coming soon','',''],
+  ['img/tsearch.webp','Flight search from Dubai to Jeddah with Flexi-pay switched on','',''],
+  ['img/tresults.webp','Flight results, each fare showing what you pay now with Flexi','',''],
+  ['img/detail.webp','Fare detail with Flexi payment split into four instalments','',''],
+  ['img/tstep1.webp','Booking step 1: passenger details and extra services','',''],
+  ['img/meals.webp','Meal add-ons with prices','',''],
+  ['img/tpay.webp','Booking step 2: Flexi payment selected, AED 217 today','',''],
+  ['img/tdone.webp','Ticket booked, with the Flexi plan','','']]
+};
+let steps=sets.shop;
+const trk=document.getElementById('trk'),prog=document.getElementById('prog'),ph=document.getElementById('ph'),pp=document.getElementById('pp');
+prog.innerHTML=steps.map(()=>'<i><b></b></i>').join('');
+let bars=[...prog.children];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let idx=0,timer=null,playing=!reduce,visible=false;
+function paint(){bars.forEach((b,i)=>{b.className=i<idx?'done':i===idx?'on':'';});void prog.offsetWidth}
+function go(i,user){idx=(i+steps.length)%steps.length;trk.scrollTo({left:idx*trk.clientWidth,behavior:reduce?'auto':'smooth'});paint();arm();}
+function arm(){clearTimeout(timer);ph.classList.toggle('paused',!(playing&&visible));if(playing&&visible)timer=setTimeout(()=>go(idx+1),3600)}
+let st;trk.addEventListener('scroll',()=>{clearTimeout(st);st=setTimeout(()=>{const i=Math.round(trk.scrollLeft/trk.clientWidth);if(i!==idx){idx=i;paint();arm();}},120)});
+document.getElementById('prv').onclick=()=>go(idx-1,1);
+document.getElementById('nxt').onclick=()=>go(idx+1,1);
+pp.onclick=()=>{playing=!playing;pp.textContent=playing?'Pause':'Play';arm();};
+if(!playing)pp.textContent='Play';
+const tS=document.getElementById('tShop'),tT=document.getElementById('tTravel');
+function journey(k){steps=sets[k];tS.setAttribute('aria-selected',k==='shop');tT.setAttribute('aria-selected',k==='travel');
+ trk.replaceChildren(...steps.map(x=>{const im=document.createElement('img');im.src=x[0];im.alt=x[1];return im;}));
+ prog.innerHTML=steps.map(()=>'<i><b></b></i>').join('');bars=[...prog.children];idx=0;trk.scrollLeft=0;paint();arm();}
+tS.onclick=()=>journey('shop');tT.onclick=()=>journey('travel');
+trk.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(idx+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(idx-1)}});
+const io=new IntersectionObserver(es=>{visible=es[0].isIntersecting;arm();},{threshold:.4});io.observe(ph);
+paint();
+const bB=document.getElementById('baB'),bA=document.getElementById('baA'),bI=document.getElementById('baImg'),bV=document.getElementById('baVid'),bC=document.getElementById('baCap');
+function ba(after){bA.setAttribute('aria-selected',after);bB.setAttribute('aria-selected',!after);bI.hidden=after;bV.hidden=!after;bC.textContent=after?'After: Ask Helena, the conversational homescreen.':'Before: the legacy homescreen.';if(after&&!reduce){bV.play().catch(()=>{})}else{bV.pause()}}
+bB.onclick=()=>ba(false);bA.onclick=()=>ba(true);
+const gB=document.getElementById('agB'),gD=document.getElementById('agD'),gBi=document.getElementById('agBi'),gDi=document.getElementById('agDi');
+function ag(d){gD.setAttribute('aria-selected',d);gB.setAttribute('aria-selected',!d);gBi.hidden=d;gDi.hidden=!d;gBi.parentElement.scrollTop=0}
+gB.onclick=()=>ag(false);gD.onclick=()=>ag(true);
+document.querySelectorAll('video').forEach(v=>{if(reduce){v.removeAttribute('autoplay');v.pause();v.controls=true;}
+ const vo=new IntersectionObserver(es=>{if(reduce)return;es[0].isIntersecting?v.play().catch(()=>{}):v.pause();});vo.observe(v);});
+}
+</script>
+</body>
+</html>
