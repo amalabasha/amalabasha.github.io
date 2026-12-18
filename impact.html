@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business impact at DeskDay · Amala Basha</title>
+<meta name="claude:search" content="A one-page product case study for a portfolio site. It shows business outcomes from repositioning a service-desk SaaS product to larger customers: revenue, retention, engagement, delivery throughput and AI monetisation, all as percentages. Dark navy page with yellow accents, before-and-after bar charts and stat tiles, like a product leader's impact report.">
+<meta name="description" content="Case study: how product decisions at DeskDay doubled MRR, lifted retention and turned AI into a paid offering in twelve months.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b1433;--bg2:#111c44;--card:#16224f;--ink:#eef1fb;--mute:#a9b3d6;--line:#263468;--blue:#3b4fd8;--teal:#4fc1c6;--sun:#f7e463;--red:#e8452c;--was:#5a6799}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.08;margin:0}
+h2{font-size:clamp(28px,3.6vw,40px);font-weight:800;margin-bottom:12px}
+h3{font-size:19px;font-weight:700;margin-bottom:8px}
+p{margin:0 0 12px;max-width:68ch}
+a{color:var(--sun)}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+.lede{color:var(--mute);font-size:18px}
+.kicker{color:var(--teal);font-weight:600}
+nav{position:sticky;top:0;z-index:5;background:rgba(11,20,51,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:12px max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+nav a{color:var(--mute);text-decoration:none;font-weight:500;font-size:15px}
+nav a:hover{color:var(--ink)}
+nav a.me{font-family:"Red Hat Display";font-size:18px;font-weight:700;color:var(--ink);margin-right:auto}
+nav a.cta{color:var(--bg);background:var(--sun);padding:8px 14px;border-radius:999px;font-weight:600}
+@media(max-width:620px){nav .links{display:none}}
+nav .links{display:flex;gap:20px}
+
+.hero h1{font-size:clamp(34px,5vw,54px);font-weight:800;margin:10px 0 16px;max-width:900px}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:28px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.kpi b{display:block;font-family:"Red Hat Display";font-weight:800;font-size:clamp(34px,4vw,44px);line-height:1;color:var(--sun)}
+.kpi span{display:block;margin-top:8px;font-weight:600}
+.kpi small{display:block;color:var(--mute);font-size:13px;margin-top:2px}
+@media(max-width:820px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.sec{border-top:1px solid var(--line)}
+.sec .num{font-family:"Red Hat Display";font-weight:800;color:var(--teal);font-size:14px;letter-spacing:.06em;text-transform:uppercase;display:block;margin-bottom:8px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:start;margin-top:8px}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
+.pd{display:grid;gap:14px}
+.pd div{border-left:3px solid var(--line);padding-left:14px}
+.pd div.me{border-color:var(--sun)}
+.pd>div>b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--mute);margin-bottom:2px}
+.pd p{margin:0}
+ul.tight{padding-left:18px;margin:6px 0 0;color:var(--mute)}
+ul.tight li{margin-bottom:4px}
+ul.tight b{color:var(--ink);font-weight:600}
+
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,2.5vw,26px)}
+.panel h4{font-family:"Red Hat Display";font-size:17px;margin:0 0 4px}
+.panel .sub{font-size:13px;color:var(--mute);margin-bottom:14px}
+.key{display:flex;gap:16px;font-size:13px;color:var(--mute);margin-bottom:12px}
+.key i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.k-was{background:var(--was)}.k-now{background:var(--sun)}
+.ba{display:grid;gap:14px}
+.row .lbl{display:flex;justify-content:space-between;gap:10px;font-size:14px;margin-bottom:5px}
+.row .lbl em{font-style:normal;color:var(--teal);font-weight:600;white-space:nowrap}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) 46px;align-items:center;gap:8px;margin:3px 0}
+.bar .tr{height:12px;background:var(--bg);border-radius:4px;overflow:hidden}
+.bar .tr i{display:block;height:100%;border-radius:0 4px 4px 0}
+.bar.was i{background:var(--was)}
+.bar.now i{background:var(--sun)}
+.bar small{font-size:13px;color:var(--mute);text-align:right;font-variant-numeric:tabular-nums}
+.bar.now small{color:var(--ink);font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}
+.stats div{background:var(--bg);border-radius:12px;padding:12px 14px}
+.stats b{display:block;font-family:"Red Hat Display";font-size:26px;font-weight:800;color:var(--sun);line-height:1.1}
+.stats span{font-size:13.5px;color:var(--mute)}
+.panel+.panel{margin-top:14px}
+.split{display:flex;height:30px;border-radius:6px;overflow:hidden;gap:2px;margin:6px 0 2px}
+.split i{display:flex;align-items:center;padding:0 8px;font-style:normal;font-size:12.5px;font-weight:600;white-space:nowrap;overflow:hidden}
+.split .f{background:var(--sun);color:var(--bg)}
+.split .b{background:var(--was);color:var(--ink)}
+.split-l{font-size:13px;color:var(--mute);display:flex;justify-content:space-between}
+
+.lim{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
+.lim div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.lim b{display:block;font-family:"Red Hat Display";font-size:16px;margin-bottom:4px}
+.lim span{font-size:14px;color:var(--mute)}
+@media(max-width:760px){.lim{grid-template-columns:minmax(0,1fr)}}
+.method{font-size:13px;color:var(--mute);max-width:none;margin-top:18px}
+
+#contact{background:var(--sun);color:var(--bg)}
+#contact h2{font-size:clamp(30px,4.5vw,48px)}
+#contact p{color:#2b2f45}
+.links2{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.links2 a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;background:var(--bg);color:var(--ink);text-decoration:none;font-weight:600}
+footer{padding:18px max(5vw,16px);color:var(--mute);font-size:14px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap"><a class="me" href="./">Amala Basha</a><span class="links"><a href="./">Portfolio</a><a href="#market">Market</a><a href="#engagement">Engagement</a><a href="#delivery">Delivery</a><a href="#ai">AI revenue</a></span><a class="cta" href="#contact">Contact</a></div></nav>
+
+<header class="band hero"><div class="wrap">
+  <span class="kicker">Case study · DeskDay · 12 months, late 2025 to late 2026</span>
+  <h1>Moving a small-MSP tool upmarket: revenue doubled, retention reached 94.5%, and AI became an add-on customers pay for.</h1>
+  <p class="lede">DeskDay was built for very small MSPs that paid little, churned often and asked for a lot. Over twelve months I helped refocus the product on larger teams, rebuilt how we planned and shipped, and turned our AI work into a paid add-on. These are the outcomes.</p>
+  <div class="kpis">
+    <div class="kpi"><b>2×</b><span>Monthly recurring revenue</span><small>with only +36% more customers</small></div>
+    <div class="kpi"><b>94.5%</b><span>Retention</span><small>up from 85.6%</small></div>
+    <div class="kpi"><b>2.9×</b><span>Daily stickiness</span><small>DAU/MAU from 15% to 44%</small></div>
+    <div class="kpi"><b>5.7×</b><span>Weekly delivery throughput</span><small>resolved work items per week</small></div>
+  </div>
+</div></header>
+
+<section id="market" class="band sec"><div class="wrap">
+  <span class="num">01 · Commercial strategy</span>
+  <h2>Revenue doubled as we moved upmarket</h2>
+  <div class="grid">
+    <div class="pd">
+      <div><b>Problem</b><p>Most customers were MSPs with 1–4 technicians: low revenue per account, a heavy feature-request load for their size, and churn driven by unstable small businesses.</p></div>
+      <div class="me"><b>My call</b><p>Using customer-size, revenue, payment and churn data, I made the case to focus on MSPs with 10–20+ technicians and internal IT teams.</p>
+        <ul class="tight">
+          <li><b>Reprioritised the roadmap</b> around what larger teams need: billing, contracts, integrations, APIs.</li>
+          <li><b>Introduced a minimum seat requirement</b> to stop low-value accounts from setting the agenda.</li>
+          <li><b>Aligned positioning</b> to larger teams, where annual plans became the natural choice.</li>
+        </ul></div>
+      <div><b>Result</b><p>Revenue grew almost three times faster than the customer count. The mix shifted to bigger, longer-committed accounts, and we signed our first enterprise customers.</p></div>
+    </div>
+    <div>
+      <figure class="panel" style="margin:0" aria-label="Before and after bars for customer mix and retention">
+        <h4>A different customer base</h4>
+        <div class="sub">Start vs end of the 12 months</div>
+        <div class="key"><span><i class="k-was"></i>Start</span><span><i class="k-now"></i>Now</span></div>
+        <div class="ba">
+          <div class="row"><div class="lbl">Customers with 10–20+ technicians<em>2.7× share</em></div>
+            <div class="bar was" title="Start: 8.5% of customers"><div class="tr"><i style="width:8.5%"></i></div><small>8.5%</small></div>
+            <div class="bar now" title="Now: 23.4% of customers"><div class="tr"><i style="width:23.4%"></i></div><small>23.4%</small></div></div>
+          <div class="row"><div class="lbl">Subscriptions on annual plans<em>4.5× share</em></div>
+            <div class="bar was" title="Start: 15% of subscriptions"><div class="tr"><i style="width:15%"></i></div><small>15%</small></div>
+            <div class="bar now" title="Now: 68% of subscriptions"><div class="tr"><i style="width:68%"></i></div><small>68%</small></div></div>
+          <div class="row"><div class="lbl">Retention<em>+8.9 pts</em></div>
+            <div class="bar was" title="Start: 85.6%"><div class="tr"><i style="width:85.6%"></i></div><small>85.6%</small></div>
+            <div class="bar now" title="Now: 94.5%"><div class="tr"><i style="width:94.5%"></i></div><small>94.5%</small></div></div>
+        </div>
+        <div class="stats">
+          <div><b>+47%</b><span>revenue per customer</span></div>
+          <div><b>−62%</b><span>churn rate</span></div>
+        </div>
+      </figure>
+      <figure class="panel" style="margin:14px 0 0" aria-label="Retention of annual versus monthly subscribers">
+        <h4>Why annual plans mattered</h4>
+        <div class="sub">Share of subscribers still paying after 12 months</div>
+        <div class="ba">
+          <div class="row"><div class="lbl">Annual plans</div><div class="bar now" title="Annual: 68% still paying at 12 months"><div class="tr"><i style="width:68%"></i></div><small>68%</small></div></div>
+          <div class="row"><div class="lbl">Monthly plans</div><div class="bar was" title="Monthly: 28% still paying at 12 months"><div class="tr"><i style="width:28%"></i></div><small>28%</small></div></div>
+        </div>
+        <p class="method" style="margin-top:12px">Annual subscribers stay about 6× longer at the median. Some of that is who chooses annual, not the plan alone.</p>
+      </figure>
+    </div>
+  </div>
+</div></section>
+
+<section id="engagement" class="band sec" style="background:var(--bg2)"><div class="wrap">
+  <span class="num">02 · Product engagement</span>
+  <h2>Fewer tourists, more daily users</h2>
+  <div class="grid">
+    <div class="pd">
+      <div><b>Problem</b><p>Analytics were connected but barely instrumented and rarely read, so product decisions ran on anecdote.</p></div>
+      <div class="me"><b>What I did</b>
+        <ul class="tight">
+          <li><b>Instrumented every release</b> in Mixpanel, backed by backend reporting.</li>
+          <li><b>Closed the feedback loop</b>: in-app surveys, customer calls and beta groups fed a monthly product review with the team.</li>
+          <li><b>Opened the platform</b> with a public API and an MCP server, so customers and their AI tools can work with DeskDay directly.</li>
+        </ul></div>
+      <div><b>Result</b><p>Casual trial traffic fell away while daily use more than doubled. The customers who stayed use DeskDay as their daily tool.</p></div>
+    </div>
+    <figure class="panel" style="margin:0" aria-label="Engagement before and after">
+      <h4>Engagement, start vs now</h4>
+      <div class="sub">Monthly averages</div>
+      <div class="key"><span><i class="k-was"></i>Start</span><span><i class="k-now"></i>Now</span></div>
+      <div class="ba">
+        <div class="row"><div class="lbl">DAU/MAU<em>+29 pts</em></div>
+          <div class="bar was" title="Start: 15.1%"><div class="tr"><i style="width:15.1%"></i></div><small>15%</small></div>
+          <div class="bar now" title="Now: 44.1%"><div class="tr"><i style="width:44.1%"></i></div><small>44%</small></div></div>
+        <div class="row"><div class="lbl">Active MSPs creating tickets in DeskDay<em>+19 pts</em></div>
+          <div class="bar was" title="Start: 25%"><div class="tr"><i style="width:25%"></i></div><small>25%</small></div>
+          <div class="bar now" title="Now: 44%"><div class="tr"><i style="width:44%"></i></div><small>44%</small></div></div>
+      </div>
+      <div class="stats">
+        <div><b>+111%</b><span>average daily active users</span></div>
+        <div><b>4.6×</b><span>MSPs using the API or MCP each month, since launch</span></div>
+      </div>
+      <p class="method" style="margin-top:12px">By month six, more MSPs connected through MCP than through the API: customers are already wiring DeskDay into their own AI tools.</p>
+    </figure>
+  </div>
+</div></section>
+
+<section id="delivery" class="band sec"><div class="wrap">
+  <span class="num">03 · Delivery</span>
+  <h2>From firefighting to shipping features</h2>
+  <div class="grid">
+    <div class="pd">
+      <div><b>Problem</b><p>Most releases slipped by weeks. Priorities changed mid-sprint, design and backend work sat idle waiting on each other, and work passed QA without meeting requirements.</p></div>
+      <div class="me"><b>What I changed</b>
+        <ul class="tight">
+          <li><b>Versioned PRDs</b> with clear acceptance criteria, and QA that rejects work that misses them.</li>
+          <li><b>Named owners</b> for frontend, backend, design and QA, with sign-off before release.</li>
+          <li><b>Scope control</b>: protected sprints, release milestones, V2 ideas deferred on purpose.</li>
+          <li><b>Smaller releases</b> with beta groups before general rollout.</li>
+        </ul></div>
+      <div><b>Result</b><p>The same team now resolves almost six times as much work each week, and nearly half of it is new product rather than fixes.</p></div>
+    </div>
+    <figure class="panel" style="margin:0" aria-label="Delivery throughput and mix">
+      <h4>Weekly throughput</h4>
+      <div class="sub">Resolved Jira work items per week, start vs now</div>
+      <div class="stats" style="margin-top:0">
+        <div><b>5.7×</b><span>work items resolved</span></div>
+        <div><b>18×</b><span>stories and tasks shipped</span></div>
+      </div>
+      <div style="margin-top:18px">
+        <div class="split-l"><span>Start</span><span>Features 14% · fixes 86%</span></div>
+        <div class="split" title="Start: 14% features, 86% bug fixes"><i class="f" style="width:14%"></i><i class="b" style="width:86%">Bug fixes</i></div>
+        <div class="split-l" style="margin-top:12px"><span>Now</span><span>Features 46% · fixes 54%</span></div>
+        <div class="split" title="Now: 46% features, 54% bug fixes"><i class="f" style="width:46%">Features</i><i class="b" style="width:54%">Bug fixes</i></div>
+      </div>
+      <div class="stats">
+        <div><b>−43%</b><span>customer-reported issues per week</span></div>
+        <div><b>3.6×</b><span>bugs closed per week</span></div>
+      </div>
+    </figure>
+  </div>
+</div></section>
+
+<section id="ai" class="band sec" style="background:var(--bg2)"><div class="wrap">
+  <span class="num">04 · AI monetisation</span>
+  <h2>AI as a revenue line, not a demo</h2>
+  <div class="grid">
+    <div class="pd">
+      <div><b>Problem</b><p>Competitors were shipping AI, and ours was limited to summaries and sentiment. It cost money to run and earned nothing.</p></div>
+      <div class="me"><b>My call</b><p>I defined the AI roadmap end to end: the Helena copilot, the Triage &amp; Dispatch agent and a conversational homescreen, each keeping the technician in control. Then I packaged them as a paid add-on with pricing built to cover usage costs. <a href="./#work">See the products →</a></p></div>
+      <div><b>Result</b><p>AI went in as a competitive foothold, not as a way to grow revenue. Charging for it came after, so it would cover its own running costs. Paid AI went live in late November 2026. Adopters have started paying, and more are exploring it on trial.</p></div>
+    </div>
+    <figure class="panel" style="margin:0" aria-label="AI monetisation results">
+      <h4>First weeks of paid AI</h4>
+      <div class="sub">Since launch, late November 2026</div>
+      <div class="stats" style="margin-top:0">
+        <div><b>30%</b><span>of AI adopters converted to paid within 3 weeks</span></div>
+        <div><b>~5%</b><span>of total MRR now comes from AI</span></div>
+      </div>
+      <p class="method" style="margin-top:12px">Both agents are live. Accuracy, automation rate and time saved per ticket are the next metrics being instrumented.</p>
+    </figure>
+  </div>
+</div></section>
+
+<section class="band sec"><div class="wrap">
+  <h2>What isn't proven yet</h2>
+  <p class="lede">I'd rather show where the evidence stops than overclaim.</p>
+  <div class="lim">
+    <div><b>CSAT hasn't moved yet</b><span>Sampled CSAT held steady through a year of heavy change. Retention and fewer customer-reported issues are the clearer signals so far; survey scores haven't fully caught up.</span></div>
+    <div><b>AI impact needs more real data</b><span>Paid AI is only weeks old. Time saved, agent accuracy and automation rate need more real usage and metrics before I make any claims.</span></div>
+    <div><b>A team result</b><span>Revenue and retention are company outcomes. I contributed to them; I didn't produce them alone.</span></div>
+  </div>
+  <p class="method">How to read these figures: start is November 2025, now is mid-December 2026 (a partial month for usage data). All figures are percentages or ratios, rounded; absolute values are kept private. Retention is cancellations over customer-months across each 12-month window, not annual logo retention. Throughput counts resolved work items, not story points, and excludes old backlog clean-up.</p>
+</div></section>
+
+<section id="contact" class="band"><div class="wrap">
+  <h2>Want the full story?</h2>
+  <p>I'm happy to walk through the data, the decisions and what I'd do differently.</p>
+  <div class="links2">
+    <a href="mailto:alungalbashaamala@gmail.com">alungalbashaamala@gmail.com</a>
+    <a href="https://wa.me/971521795623" target="_blank" rel="noopener">+971 52 179 5623</a>
+    <a href="https://www.linkedin.com/in/amala-basha-alungal-b0811a3b/">LinkedIn</a>
+    <a href="./">Back to portfolio</a>
+  </div>
+</div></section>
+<footer><div class="wrap">Amala Basha · B.Tech Computer Science · PMP® · CSPO®</div></footer>
+</body>
+</html>
