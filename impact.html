@@ -28,9 +28,16 @@ nav a{color:var(--mute);text-decoration:none;font-weight:500;font-size:15px}
 nav a:hover{color:var(--ink)}
 nav a.me{font-family:"Red Hat Display";font-size:18px;font-weight:700;color:var(--ink);margin-right:auto}
 nav a.cta{color:var(--bg);background:var(--sun);padding:8px 14px;border-radius:999px;font-weight:600}
-@media(max-width:620px){nav .links{display:none}}
 nav .links{display:flex;gap:20px}
+@media(max-width:620px){nav .links{display:none}}
 
+.backbar{position:sticky;top:73px;z-index:4;height:40px;margin-top:calc(clamp(36px,5vw,72px) - 8px);padding-inline:max(5vw,16px);pointer-events:none}
+.back{pointer-events:auto;display:inline-flex;align-items:center;min-height:40px;padding:0 14px;margin-left:-14px;border:1px solid transparent;border-radius:999px;color:var(--mute);text-decoration:none;font-weight:600;font-size:15px;transition:background .2s,border-color .2s}
+.back:hover{color:var(--sun)}
+.back:focus-visible{outline:2px solid var(--sun);outline-offset:3px}
+.stuck .back{background:rgba(22,34,79,.92);border-color:var(--line);backdrop-filter:blur(8px);color:var(--ink);box-shadow:0 10px 24px -14px #000}
+.band.hero{padding-top:14px}
+.hero .kicker{display:block}
 .hero h1{font-size:clamp(34px,5vw,54px);font-weight:800;margin:10px 0 16px;max-width:900px}
 .kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:28px}
 .kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
@@ -93,11 +100,18 @@ ul.tight b{color:var(--ink);font-weight:600}
 .links2 a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;background:var(--bg);color:var(--ink);text-decoration:none;font-weight:600}
 footer{padding:18px max(5vw,16px);color:var(--mute);font-size:14px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.nextcs{border-top:1px solid var(--line);padding-block:clamp(28px,4vw,44px)}
+.nextcs .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.nextcs span{display:block;font-size:13px;color:var(--teal);font-weight:600;margin-bottom:4px}
+.nextcs b{font-family:"Red Hat Display";font-size:clamp(20px,2.4vw,26px)}
+.nextcs a.go{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;background:var(--sun);color:var(--bg);text-decoration:none;font-weight:600}
 </style>
 </head>
 <body>
 
 <nav><div class="wrap"><a class="me" href="./">Amala Basha</a><span class="links"><a href="./">Portfolio</a><a href="#market">Market</a><a href="#engagement">Engagement</a><a href="#delivery">Delivery</a><a href="#ai">AI revenue</a></span><a class="cta" href="#contact">Contact</a></div></nav>
+<div class="backbar"><div class="wrap"><a class="back" href="./">← Back to portfolio</a></div></div>
 
 <header class="band hero"><div class="wrap">
   <span class="kicker">Case study · DeskDay · 12 months, late 2025 to late 2026</span>
@@ -262,6 +276,11 @@ footer{padding:18px max(5vw,16px);color:var(--mute);font-size:14px}
   <p class="method">How to read these figures: start is November 2025, now is mid-December 2026 (a partial month for usage data). All figures are percentages or ratios, rounded; absolute values are kept private. Retention is cancellations over customer-months across each 12-month window, not annual logo retention. Throughput counts resolved work items, not story points, and excludes old backlog clean-up.</p>
 </div></section>
 
+<section class="nextcs"><div class="wrap">
+  <div><span>Next case study</span><b>AlifX: built a multi-vertical super app from 0 to 1</b></div>
+  <a class="go" href="alifx.html">Read it →</a>
+</div></section>
+
 <section id="contact" class="band"><div class="wrap">
   <h2>Want the full story?</h2>
   <p>I'm happy to walk through the data, the decisions and what I'd do differently.</p>
@@ -273,5 +292,8 @@ footer{padding:18px max(5vw,16px);color:var(--mute);font-size:14px}
   </div>
 </div></section>
 <footer><div class="wrap">Amala Basha · B.Tech Computer Science · PMP® · CSPO®</div></footer>
+<script>
+{const bar=document.querySelector('.backbar');const f=()=>bar.classList.toggle('stuck',bar.getBoundingClientRect().top<=73.5&&scrollY>10);addEventListener('scroll',f,{passive:true});f();}
+</script>
 </body>
 </html>

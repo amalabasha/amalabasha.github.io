@@ -38,8 +38,23 @@ nav a.me{font-family:"Red Hat Display";font-size:18px;font-weight:700;color:var(
 nav a.me:hover{color:var(--sun)}
 nav a.cta{color:var(--bg);background:var(--sun);padding:8px 14px;border-radius:999px;font-weight:600}
 @media(max-width:620px){nav .links{display:none}}
+nav .links{align-items:center}
+.dd{position:relative}
+.dd button{border:0;background:none;padding:0;color:var(--mute);font:500 15px "Red Hat Text",sans-serif;cursor:pointer}
+.dd button:hover,.dd button[aria-expanded=true]{color:var(--ink)}
+.dd button i{font-style:normal;font-size:11px;margin-left:2px}
+.dd button:focus-visible,.ddm a:focus-visible{outline:2px solid var(--sun);outline-offset:3px;border-radius:4px}
+.ddm{display:none;position:absolute;right:0;top:100%;padding-top:12px;min-width:260px}
+.ddm::before{content:"";position:absolute;inset:12px 0 0;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 20px 40px -20px #000}
+.ddm a{position:relative;display:block;padding:10px 14px}
+.ddm a:first-child{margin-top:6px}.ddm a:last-child{margin-bottom:6px}
+.ddm b{display:block;color:var(--ink);font-family:"Red Hat Display";font-size:16px}
+.ddm small{color:var(--mute);font-size:13px}
+.ddm a:hover b{color:var(--sun)}
+.dd.open .ddm{display:block}
+@media(hover:hover){.dd:hover .ddm{display:block}}
 </style>
-<nav><div class="wrap"><a class="me" href="https://www.linkedin.com/in/amala-basha-alungal-b0811a3b/" target="_blank" rel="noopener">Amala Basha</a><span class="links"><a href="#work">Today</a><a href="#how">My approach</a><a href="#before">Before AI</a><a href="impact.html">Impact</a></span><a class="cta" href="#contact">Contact</a></div></nav>
+<nav><div class="wrap"><a class="me" href="https://www.linkedin.com/in/amala-basha-alungal-b0811a3b/" target="_blank" rel="noopener">Amala Basha</a><span class="links"><a href="#work">Today</a><a href="#how">My approach</a><a href="#before">Before AI</a><span class="dd"><button type="button" id="ddB" aria-expanded="false" aria-controls="ddM">Impact <i aria-hidden="true">▾</i></button><span class="ddm" id="ddM"><a href="impact.html"><b>DeskDay</b><small>Moving upmarket and paid AI</small></a><a href="alifx.html"><b>AlifX</b><small>Super app from zero to launch</small></a></span></span></span><a class="cta" href="#contact">Contact</a></div></nav>
 
 <style>
 .hero .wrap{display:block}
@@ -322,17 +337,14 @@ nav a.cta{color:var(--bg);background:var(--sun);padding:8px 14px;border-radius:9
 .chips span{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:4px 10px;color:var(--mute)}
 @media(max-width:760px){.prev{grid-template-columns:minmax(0,1fr)}}
 </style>
-<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-.alif{--ab:#00a3ff;--abs:#e3f4ff;--ag:#f2f4f7;--ai:#121826;--am:#6b7a90;background:var(--ag);color:var(--ai);font-family:Roboto,system-ui,sans-serif}
 .alif .wrap{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(28px,6vw,80px);align-items:center}
-.alif h2{font-family:Roboto,sans-serif;font-weight:700;color:var(--ai)}
-.alif .who{color:var(--am);font-size:15px;margin-bottom:8px}
-.alif p{color:#3b475a}
-.phone{position:relative;background:#0e1117;border-radius:44px;padding:12px;box-shadow:0 40px 70px -30px rgba(0,60,120,.45);max-width:340px;margin:0 auto;width:100%}
+.alif .who{color:var(--mute);font-size:14px;margin-bottom:6px}
+.alif p{color:var(--mute)}
+.phone{position:relative;background:#05091d;border:1px solid var(--line);border-radius:44px;padding:12px;box-shadow:0 30px 60px -30px #000;max-width:340px;margin:0 auto;width:100%}
 .prog{position:absolute;z-index:2;top:5px;left:40px;right:40px;display:flex;gap:4px}
 .prog i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.22);overflow:hidden}
-.prog i b{display:block;height:100%;width:0;background:var(--ab)}
+.prog i b{display:block;height:100%;width:0;background:var(--sun)}
 .prog i.done b{width:100%}
 .prog i.on b{animation:fill var(--dur,3.6s) linear forwards}
 .paused .prog i.on b{animation-play-state:paused}
@@ -341,23 +353,20 @@ nav a.cta{color:var(--bg);background:var(--sun);padding:8px 14px;border-radius:9
 .track::-webkit-scrollbar{display:none}
 .track img{flex:0 0 100%;width:100%;aspect-ratio:540/1072;scroll-snap-align:start;object-fit:cover}
 .ctl{display:flex;justify-content:center;gap:10px;margin-top:16px}
-.ctl button{min-width:44px;height:44px;border-radius:999px;border:0;background:#fff;color:var(--ai);font:500 15px Roboto,sans-serif;padding:0 16px;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.08)}
-.ctl button:focus-visible,.flow button:focus-visible{outline:3px solid var(--ab);outline-offset:2px}
-.flow{list-style:none;padding:0;margin:22px 0;display:grid;gap:6px}
-.flow button{width:100%;text-align:left;border:0;background:transparent;border-radius:12px;padding:10px 14px;font:16px/1.4 Roboto,sans-serif;color:var(--am);cursor:pointer;min-height:44px}
-.flow button b{color:var(--ai);font-weight:500;margin-right:6px}
-.flow button.on{background:#fff;color:#3b475a;box-shadow:0 2px 10px rgba(0,0,0,.06)}
-.flow button.on b{color:var(--ab)}
-.alif .did{padding-left:18px;margin:16px 0 18px;color:#3b475a}
-.alif .did li{margin-bottom:6px}
-.alif .note{font-size:11.5px;line-height:1.4;color:var(--am);margin-top:12px}
-.scap{text-align:center;font-size:15px;color:#3b475a;min-height:3em;margin:12px auto 0;max-width:340px}
-.scap b{color:var(--ai);font-weight:500}
+.ctl button{min-width:44px;height:44px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px "Red Hat Text",sans-serif;padding:0 16px;cursor:pointer}
+.ctl button:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.alif .did{padding-left:18px;margin:16px 0 18px;color:var(--mute)}
+.alif .did li{margin-bottom:8px}
+.alif .did b{color:var(--ink);font-weight:600}
+.alif .tag{margin-bottom:10px}
 .atabs{display:flex;justify-content:center;margin-bottom:14px}
-.alif .chips{display:flex;flex-wrap:wrap;gap:8px}
-.alif .chips span{font-size:13px;background:var(--abs);color:#0a6fb0;border-radius:999px;padding:5px 11px;font-weight:500}
 @media(max-width:820px){.alif .wrap{grid-template-columns:minmax(0,1fr)}.phone{max-width:300px}}
 </style>
+<section class="band imp" style="padding-block:clamp(28px,4vw,44px)"><div class="wrap">
+  <div><span class="t">Product delivery at AlifX · 20 months</span>
+    <div class="k"><div><b>0→1</b><span>concept to live, 3 platforms</span></div><div><b>2</b><span>verticals launched</span></div><div><b>5</b><span>flight integrations live</span></div><div><b>26+</b><span>cross-functional team, 9 functions</span></div></div></div>
+  <a class="btn p" href="alifx.html">Read the case study →</a>
+</div></section>
 <section id="before" class="band alif"><div class="wrap">
   <div>
     <div class="atabs"><span class="batabs" role="tablist" aria-label="AlifX journeys"><button type="button" role="tab" id="tShop" aria-selected="true">Shop</button><button type="button" role="tab" id="tTravel" aria-selected="false">Travel</button></span></div>
@@ -375,16 +384,18 @@ nav a.cta{color:var(--bg);background:var(--sun);padding:8px 14px;border-radius:9
   </div>
   <div>
     <div class="who">Alif Technology, Dubai · 2023–2025</div>
-    <h2>AlifX: a super app from zero to launch</h2>
-    <p>I owned strategy and roadmap for AlifX, a super app spanning e-commerce, travel and more, shipped on web, iOS and Android. Flexi payment, buy now and pay over time, ran through every journey.</p>
+    <span class="tag t-live">0→1 · Launched</span>
+    <h2>AlifX: Taking a multi-vertical super app from 0 to launch</h2>
+    <p>AlifX brought shopping, flights and flexible payments into one app. I was responsible for shaping the product from the ground up, working directly with the CEO and coordinating the work across web, iOS and Android.</p>
+    <p>The idea was to bring together a few connected experiences, rather than build three separate products.</p>
     <ul class="did">
-      <li>Led Engineering, QA, Design and Marketing from discovery through release and adoption.</li>
-      <li>Wrote the PRDs and built Gen AI prototypes to settle design calls before handoff.</li>
-      <li>Kept senior leadership and multiple vendors aligned on scope and trade-offs.</li>
-      <li>Turned surveys, feedback loops and discovery sessions into product decisions.</li>
-      <li>Integrated external payment, buy now pay later and last-mile delivery partners across the UAE.</li>
+      <li><b>Shop:</b> An electronics marketplace where customers could pay upfront or split the cost with FlexiPay. The instalment option was part of the shopping journey, visible alongside product prices and built into checkout.</li>
+      <li><b>Flights:</b> A way for UAE expats to book flights home and pay over time through FlexiBook. Tickets were issued upfront, while the full booking reference was released once the customer completed their instalments, at least five days before departure.</li>
+      <li><b>One payment and identity layer:</b> Both experiences used the same underlying ecosystem for e-KYC, payments and instalments, so customers could move between shopping and travel without separate payment journeys.</li>
+      <li><b>Connecting the ecosystem:</b> This meant bringing together Checkout.com, ShuftiPro, three flight aggregators, two direct airline connections and UAE delivery partners. We also took two third-party BNPL integrations through UAT.</li>
+      <li><b>Bringing it all together:</b> The work involved more than 26 people across nine functions, from product and engineering to compliance, operations and customer support.</li>
     </ul>
-    <div class="chips"><span>Checkout.com</span><span>Tabby</span><span>Tamara</span><span>iMile</span><span>Jeebly</span><span>Tawseel</span></div>
+    <div class="ints"><span class="lbl">AlifX integrations</span><span>Checkout.com</span><span>ShuftiPro</span><span>Tabby</span><span>Tamara</span><span>Mystifly</span><span>PKFare</span><span>FlightsLogic</span><span>Air Arabia</span><span>flydubai</span><span>iMile</span><span>Jeebly</span><span>Tawseel</span></div>
   </div>
 </div></section>
 
@@ -532,6 +543,14 @@ gB.onclick=()=>ag(false);gD.onclick=()=>ag(true);
 document.querySelectorAll('video').forEach(v=>{if(reduce){v.removeAttribute('autoplay');v.pause();v.controls=true;}
  const vo=new IntersectionObserver(es=>{if(reduce)return;es[0].isIntersecting?v.play().catch(()=>{}):v.pause();});vo.observe(v);});
 }
+</script>
+<script>
+{const d=document.querySelector('.dd'),b=document.getElementById('ddB');
+const set=o=>{d.classList.toggle('open',o);b.setAttribute('aria-expanded',o)};
+b.addEventListener('click',()=>set(!d.classList.contains('open')));
+document.addEventListener('click',e=>{if(!d.contains(e.target))set(false)});
+d.addEventListener('keydown',e=>{if(e.key==='Escape'){set(false);b.focus()}});
+d.addEventListener('focusout',e=>{if(!d.contains(e.relatedTarget))set(false)});}
 </script>
 </body>
 </html>
